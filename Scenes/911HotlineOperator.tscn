@@ -1,0 +1,67 @@
+[gd_scene load_steps=5 format=3 uid="uid://bqy2gn1jli432"]
+
+[ext_resource type="Script" uid="uid://4s4b36npg66b" path="res://Scenes/911_hotline_operator.gd" id="1_1koi2"]
+[ext_resource type="Texture2D" uid="uid://c74yhdtyluw6h" path="res://Assets/Whole Computer Screen.png" id="1_skwv4"]
+[ext_resource type="FontFile" uid="uid://d1hca6hmwsjqr" path="res://Pixelify_Sans/PixelifySans-VariableFont_wght.ttf" id="3_7t0xh"]
+[ext_resource type="AudioStream" uid="uid://ceq6wtx3htlkx" path="res://Assets/Typing Keyboard ASMR - Royalty-free Music.mp3" id="4_mrp3v"]
+
+[node name="9-1-1 Hotline Operator" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+script = ExtResource("1_1koi2")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+offset_right = 1152.0
+offset_bottom = 647.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("1_skwv4")
+expand_mode = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+offset_left = 15.0
+offset_top = 16.0
+offset_right = 1137.0
+offset_bottom = 556.0
+
+[node name="Label" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 1
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_fonts/font = ExtResource("3_7t0xh")
+theme_override_font_sizes/font_size = 54
+text = "9-1-1 Hotline Operator"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RichTextLabel" type="RichTextLabel" parent="VBoxContainer"]
+clip_contents = false
+layout_mode = 2
+size_flags_vertical = 6
+size_flags_stretch_ratio = 20.0
+theme_override_fonts/normal_font = ExtResource("3_7t0xh")
+theme_override_font_sizes/normal_font_size = 22
+text = "Hello there, this is a message from  911 Operator, how may I assist you?"
+fit_content = true
+horizontal_alignment = 1
+vertical_alignment = 1
+visible_characters_behavior = 1
+
+[node name="Button" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 10
+text = "Start"
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 5.0
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+unique_name_in_owner = true
+stream = ExtResource("4_mrp3v")
+
+[connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_button_pressed"]

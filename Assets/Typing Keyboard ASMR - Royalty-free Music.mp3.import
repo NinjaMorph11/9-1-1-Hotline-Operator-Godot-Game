@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ceq6wtx3htlkx"
+path="res://.godot/imported/Typing Keyboard ASMR - Royalty-free Music.mp3-ccf1b3840f9363be3392398fca75fda3.mp3str"
+
+[deps]
+
+source_file="res://Assets/Typing Keyboard ASMR - Royalty-free Music.mp3"
+dest_files=["res://.godot/imported/Typing Keyboard ASMR - Royalty-free Music.mp3-ccf1b3840f9363be3392398fca75fda3.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
